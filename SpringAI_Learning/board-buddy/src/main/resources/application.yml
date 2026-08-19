@@ -1,0 +1,7 @@
+spring:
+  application:
+    name: 'board-buddy'
+  ai:
+    openai:
+      api-key: ${SPRING_AI_OPENAI_API_KEY}
+
